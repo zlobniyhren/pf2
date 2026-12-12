@@ -672,7 +672,7 @@
     "kmwawjbnq4yxm": {
       "name": "Изенгард",
       "level": 1,
-      "xp": "74",
+      "xp": "120",
       "charter": "Субсидия",
       "heartland": "Руины",
       "gov": "Республика",
@@ -897,7 +897,7 @@
         }
       ],
       "activeSett": "smwawjbnqxcda",
-      "_ts": 1796494643379
+      "_ts": 1797095556976
     }
   },
   "kactive": "kmwawjbnq4yxm"
